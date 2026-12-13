@@ -90,10 +90,10 @@ Maintainer: AndyOldTech
 Installed-Size: 84
 Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
 Filename: debs/com.andyoldtech.wikifix_1.0.2_iphoneos-arm.deb
-Size: 17832
-MD5sum: 82c28ef125d116c45b2ddcecbd9df1d1
-SHA1: 13d7bbb4306c3008a7449346452a97d4274e9998
-SHA256: 955dec4e8f69c73f0da4f6ae0acbd69f5e5ebbb1f42eeedf082aa6e6c43d2aa9
+Size: 17824
+MD5sum: 47feb10eedf61234a2b6123ee72bd764
+SHA1: e657326212d095ba31559456f450e6a7cf8a4d06
+SHA256: 187b45532e1a6349c5ba7d95884966b3e3efbe2e0d1642658586b1da0cddbc78
 Section: Tweaks
 Description: Fixes the Wikipedia app on iOS 6 (articles, search descriptions, styles)
 Author: AndyOldTech
