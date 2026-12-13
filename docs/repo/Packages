@@ -59,22 +59,6 @@ Description: Fixes the launch crash of Google Maps 4.3.0 on iOS 6 so the app wor
 Author: AndyOldTech
 Name: Google Maps Fix
 
-Package: com.andyoldtech.wikifix
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: AndyOldTech
-Installed-Size: 84
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Filename: debs/com.andyoldtech.wikifix_1.0.0_iphoneos-arm.deb
-Size: 16650
-MD5sum: 5c9c5c48ab19260107bdcb2e9d6f2c96
-SHA1: a58dd2cd87c571f241a734fce4486e2307baea1a
-SHA256: e383ac2a4d2476420f0764d65236005f13a36fa37377c0514c296cd1ebcf01ff
-Section: Tweaks
-Description: Fixes the Wikipedia app on iOS 6 (articles, search descriptions, styles)
-Author: AndyOldTech
-Name: WikiFix
-
 Package: com.example.gmaillegacylogin
 Version: 1.0
 Architecture: iphoneos-arm
@@ -98,4 +82,20 @@ Description: Makes the old Gmail app work again on iOS 6 (login + new-mail notif
  Works only in the Gmail app. Leave the app open (do not close it) to get notifications.
 Author: AndyOldTech
 Name: GmailLegacyLogin
+
+Package: com.andyoldtech.wikifix
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: AndyOldTech
+Installed-Size: 84
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/com.andyoldtech.wikifix_1.0.2_iphoneos-arm.deb
+Size: 17832
+MD5sum: 82c28ef125d116c45b2ddcecbd9df1d1
+SHA1: 13d7bbb4306c3008a7449346452a97d4274e9998
+SHA256: 955dec4e8f69c73f0da4f6ae0acbd69f5e5ebbb1f42eeedf082aa6e6c43d2aa9
+Section: Tweaks
+Description: Fixes the Wikipedia app on iOS 6 (articles, search descriptions, styles)
+Author: AndyOldTech
+Name: WikiFix
 
